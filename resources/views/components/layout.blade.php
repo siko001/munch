@@ -129,8 +129,7 @@
             </div>
             <div class="footer-info">
                 <p>
-                    &copy; <span id="displayYear"></span> All Rights Reserved <a href="https://neilmallia.com"
-                        traget="_blank">Neil Mallia</a>
+                    &copy; <span id="displayYear"></span> Built by <a href="https://neilmallia.com/">Neil Mallia</a>, co-founder of <a href="https://atxdigital.mt/" style="text-decoration: underline">ATX Digital</a>
                 </p>
             </div>
         </div>
